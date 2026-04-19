@@ -1,0 +1,22 @@
+:root {
+  --font-family: Inter, "Segoe UI", sans-serif;
+  --page-bg: #fffdfa;
+  --surface: #ffffff;
+  --surface-soft: #faf7f2;
+  --surface-muted: #f7f4ef;
+  --text-strong: #1c1c20;
+  --text-body: #6d6a68;
+  --text-soft: #97918d;
+  --border-soft: rgba(34, 32, 31, 0.08);
+  --shadow-soft: 0 28px 60px rgba(21, 18, 17, 0.08);
+  --shadow-card: 0 24px 44px rgba(31, 28, 26, 0.08);
+  --gradient-primary: linear-gradient(90deg, #6c97f0 0%, #e7ba62 100%);
+  --gradient-accent: linear-gradient(135deg, #f57254 0%, #ff9b6f 100%);
+  --gradient-card: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 244, 237, 0.98) 100%);
+  --container-width: 1180px;
+  --section-gap: 116px;
+  --radius-xl: 36px;
+  --radius-lg: 28px;
+  --radius-md: 20px;
+  --transition: 300ms ease;
+}

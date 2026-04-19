@@ -1,0 +1,66 @@
+{
+  "navigation": {
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Grafterr logo",
+      "wordmark": "Grafterr"
+    },
+    "links": [
+      { "label": "Products", "href": "#features" },
+      { "label": "Solutions", "href": "#hero" }
+    ],
+    "cta": {
+      "label": "Book a demo",
+      "href": "#features"
+    }
+  },
+  "hero": {
+    "headlinePrefix": "Looking for a new",
+    "headlineGradient": "technology provider?",
+    "subheadline": "Explore our success stories to see how businesses like yours have transformed with Grafterr's technology.",
+    "cta": {
+      "label": "Learn more",
+      "href": "#features"
+    },
+    "decorativeShapes": [
+      {
+        "name": "teal-orb",
+        "className": "shape shape-orb"
+      },
+      {
+        "name": "coral-block",
+        "className": "shape shape-block"
+      }
+    ]
+  },
+  "featuresSection": {
+    "title": "More ways Grafterr can help you",
+    "titleAccent": "grow your business",
+    "subtitle": "An award-winning, end-to-end restaurant technology & payments platform, designed to streamline food service and automate complex venue operations.",
+    "products": [
+      {
+        "title": "Point of sale",
+        "description": "A streamlined order and payment hub that keeps staff fast, accurate, and ready for busy service windows.",
+        "variant": "pos"
+      },
+      {
+        "title": "Self-service",
+        "description": "Modern kiosk ordering with a guest-friendly interface that reduces queues and increases average basket size.",
+        "variant": "self"
+      },
+      {
+        "title": "Kitchen management",
+        "description": "Live station visibility, ticket orchestration, and prep control built for high-volume teams.",
+        "variant": "kitchen"
+      }
+    ],
+    "carousel": {
+      "itemsPerView": {
+        "mobile": 1,
+        "tablet": 2,
+        "desktop": 3
+      },
+      "showArrows": true
+    }
+  }
+}
